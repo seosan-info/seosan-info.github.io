@@ -39,8 +39,9 @@
   --sh2:0 2px 6px rgba(22,33,28,.06), 0 14px 30px rgba(22,33,28,.08);
   --sh3:0 20px 44px rgba(22,33,28,.13);
   --maxw:1080px;
-  /* 지역 버튼 한 줄 높이 — 화면 높이에 맞춰 늘었다 줄었다 한다 */
-  --row-h:clamp(62px,13.2vh,116px);
+  /* 지역 버튼 높이 — 글자에 딱 맞는 아담한 버튼(2026-12-06 축소 확정)
+     모바일 52~56px, 태블릿·PC 60~68px */
+  --row-h:clamp(52px,7.2vh,56px);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -159,14 +160,14 @@ img{max-width:100%}
 .hero-install:focus-visible{outline:3px solid rgba(255,255,255,.85);outline-offset:2px}
 
 /* ── 지역 선택 (지역명만, 한 화면 그리드) ─────────────────── */
-main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:10px;padding-bottom:4px}
+main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bottom:4px}
 .regions-wrap{display:flex;flex-direction:column;min-height:0}
-.regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;
+.regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;
   margin:0;padding:0;list-style:none}
 .regions li{display:flex;min-width:0}
 .card{position:relative;display:flex;flex:1 1 auto;align-items:center;justify-content:center;
-  min-height:var(--row-h);padding:8px 10px;
-  background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh1);
+  min-height:var(--row-h);padding:6px 10px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh1);
   text-decoration:none;overflow:hidden;
   transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,background .16s ease}
 .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--green);
@@ -212,14 +213,14 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 
 /* 태블릿·PC: 5열 × 2행 */
 @media(min-width:600px){
-  :root{--row-h:clamp(84px,12vh,124px)}
+  :root{--row-h:clamp(60px,8.2vh,68px)}
   .regions{grid-template-columns:repeat(5,minmax(0,1fr))}
   .hero h1{font-size:clamp(26px,3.2vw,34px)}
   .hero .sub{font-size:clamp(13.4px,1.3vw,15px)}
   main{padding-top:12px}
 }
 @media(min-width:900px){
-  :root{--row-h:clamp(118px,18vh,176px)}
+  :root{--row-h:clamp(64px,8vh,70px)}
   .hero-inner{padding-top:26px;padding-bottom:28px}
   .hero h1{font-size:clamp(32px,2.9vw,42px)}
   .hero .sub{margin-top:11px;font-size:16px}
