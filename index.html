@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>충남 통합생활정보 | 서산·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종 10개 생활권</title>
-<meta name="description" content="충남·세종 10개 생활권을 한눈에. 서산 시내권·성연면·당진·내포·홍성·예산·보령·아산·천안·논산·부여·공주·세종의 병의원·약국·마트·놀이터·아이 나들이·축제·버스노선 정보를 지역별 사이트에서 골라 보세요.">
+<title>충남 통합생활정보 | 서산·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종 11개 생활권</title>
+<meta name="description" content="충남·세종 11개 생활권을 한눈에. 서산 시내권·성연면·당진·내포·홍성·예산·보령·아산·천안·논산·부여·공주·세종의 병의원·약국·마트·놀이터·아이 나들이·축제·버스노선 정보를 지역별 사이트에서 골라 보세요.">
 <meta name="theme-color" content="#1f6b52">
 <meta property="og:type" content="website">
-<meta property="og:title" content="충남 통합생활정보 — 10개 생활권 한눈에">
+<meta property="og:title" content="충남 통합생활정보 — 11개 생활권 한눈에">
 <meta property="og:description" content="서산·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종. 사는 동네 생활정보를 한 곳에서 골라 보세요. 병의원·약국부터 마트·놀이터·축제·버스노선표까지.">
 <meta property="og:url" content="https://seosan-info.github.io/">
 <meta property="og:site_name" content="충남 통합생활정보">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="https://seosan-info.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="충남 통합생활정보 — 10개 생활권 한눈에">
+<meta name="twitter:title" content="충남 통합생활정보 — 11개 생활권 한눈에">
 <meta name="twitter:description" content="서산·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종 생활정보를 한 곳에서.">
 <meta name="twitter:image" content="https://seosan-info.github.io/og.jpg">
 <link rel="manifest" href="manifest.json">
@@ -160,7 +160,7 @@ img{max-width:100%}
 .hero-install:focus-visible{outline:3px solid rgba(255,255,255,.85);outline-offset:2px}
 
 /* ── 지역 선택 (지역명 + 좌측 액센트·우측 화살표, 한 화면 그리드) ─────────
-   · 인구수 많은 순으로 배치(천안 → 공주·세종 → … → 성연면).
+   · 인구수 많은 순으로 배치(천안 → 세종 → … → 공주 → … → 성연면).
    · 카드 표면은 순백 대신 아주 은은한 상하 그라데이션 + 지역색 미세한 빛.
    · 좌측 얇은 액센트 바 · 우측 둥근 → 배지로 '누르면 이동' 느낌을 준다. */
 main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bottom:4px}
@@ -192,7 +192,8 @@ main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bo
   color:var(--ink);word-break:keep-all;white-space:nowrap;text-align:center}
 /* 지역별 은은한 색 포인트 */
 .card[data-r="cheonan"]{--c:#3a72c4;--cb:rgba(58,114,196,.13);--ct:rgba(58,114,196,.055)}
-.card[data-r="gongju-sejong"]{--c:#6a5acd;--cb:rgba(106,90,205,.13);--ct:rgba(106,90,205,.055)}
+.card[data-r="sejong"]{--c:#6a5acd;--cb:rgba(106,90,205,.13);--ct:rgba(106,90,205,.055)}
+.card[data-r="gongju"]{--c:#7b4a8c;--cb:rgba(123,74,140,.13);--ct:rgba(123,74,140,.055)}
 .card[data-r="asan"]{--c:#1a8f89;--cb:rgba(26,143,137,.13);--ct:rgba(26,143,137,.055)}
 .card[data-r="seosancity"]{--c:#2c8a5b;--cb:rgba(44,138,91,.13);--ct:rgba(44,138,91,.055)}
 .card[data-r="dangjincity"]{--c:#b9801c;--cb:rgba(185,128,28,.14);--ct:rgba(185,128,28,.06)}
@@ -212,6 +213,17 @@ main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bo
 }
 @media(prefers-reduced-motion:reduce){
   .card,.card::before,.card .ar{transition:none}
+}
+
+/* 카드 수가 홀수면 마지막 한 장이 혼자 남는다 → 그 한 장만 가운데 한 칸 폭으로 둔다
+   (모바일 2열·태블릿/PC 5열 모두, 열 폭과 간격에 맞춰 계산) */
+.regions li:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}
+.regions li:last-child:nth-child(odd) .card{flex:0 0 calc(50% - 3.5px)}
+@media(min-width:600px){
+  .regions li:last-child:nth-child(odd) .card{flex:0 0 calc(20% - 5.6px)}
+}
+@media(min-width:900px){
+  .regions li:last-child:nth-child(odd) .card{flex:0 0 calc(20% - 8px)}
 }
 
 .footnote{margin:14px 0 0;padding:10px 12px;border:1px dashed var(--line);border-radius:12px;background:#fbfcf9}
@@ -317,11 +329,12 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   <div class="regions-wrap">
     <ul class="regions" aria-label="지역 생활정보 선택">
       <li><a class="card" data-r="cheonan" href="https://seosan-info.github.io/cheonan/"><b>천안시</b><span class="ar" aria-hidden="true"></span></a></li>
-      <li><a class="card" data-r="gongju-sejong" href="https://seosan-info.github.io/gongju-sejong/"><b>공주·세종</b><span class="ar" aria-hidden="true"></span></a></li>
+      <li><a class="card" data-r="sejong" href="https://seosan-info.github.io/sejong/"><b>세종시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="asan" href="https://seosan-info.github.io/asan/"><b>아산시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="seosancity" href="https://seosan-info.github.io/seosancity/"><b>서산시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="dangjincity" href="https://seosan-info.github.io/dangjincity/"><b>당진시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="nonsan-buyeo" href="https://seosan-info.github.io/nonsan-buyeo/"><b>논산·부여</b><span class="ar" aria-hidden="true"></span></a></li>
+      <li><a class="card" data-r="gongju" href="https://seosan-info.github.io/gongju/"><b>공주시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="naepo" href="https://seosan-info.github.io/naepo/"><b>내포·홍성</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="boryeong" href="https://seosan-info.github.io/boryeong/"><b>보령시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="yesan" href="https://seosan-info.github.io/yesan/"><b>예산군</b><span class="ar" aria-hidden="true"></span></a></li>
@@ -337,7 +350,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 
 <footer>
   <div class="fw">
-    <span class="fl"><span class="fdot"></span>충남 통합생활정보 · 지역 10곳 · 네이버지도·카카오맵 교차확인</span>
+    <span class="fl"><span class="fdot"></span>충남 통합생활정보 · 지역 11곳 · 네이버지도·카카오맵 교차확인</span>
     <span class="fright"><a href="#top" id="totop">맨 위로</a></span>
     <p class="fnote">상단 할인정보 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
   </div>
