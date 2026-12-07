@@ -1,0 +1,11 @@
+# https://seosan-info.github.io/  (충남·세종·전북 생활정보 전체)
+# robots.txt는 호스트 루트에만 있으면 하위 경로(/seosancity/, /jeonju/ 등) 전체에 적용됩니다.
+# 네이버/구글 공통 표준. 하위 경로에 별도 robots.txt를 두면 무시됩니다.
+
+User-agent: *
+Allow: /
+
+# 내부 운영 페이지(피클 합동 비서실)는 검색 노출 대상이 아니면 아래 주석을 해제하세요.
+# Disallow: /sungyeon/office/
+
+Sitemap: https://seosan-info.github.io/sitemap.xml
