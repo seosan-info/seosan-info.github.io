@@ -48,4 +48,13 @@
   <sitemap>
     <loc>https://seosan-info.github.io/gunsan/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/wanju/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/jeongeup/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/gimje/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
