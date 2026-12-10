@@ -230,6 +230,44 @@ main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bo
 .footnote p{margin:0;font-size:11.6px;line-height:1.55;color:var(--muted);word-break:keep-all}
 .footnote p + p{margin-top:3px}
 
+/* ── 권역 이동 (충남·세종 · 전북 · 전남·광주) ────────────────────────────
+   2026-12-11 추가. 허브 맨 아래에서 다른 권역 허브로 바로 건너간다.
+   · 지금 보고 있는 권역은 초록으로 채워 두고 흰 점으로 '현재'를 표시한다.
+   · 허브에 ?me=1 로 들어와도 이동 링크에 그대로 이어 붙는다(아래 passQuery). */
+.hubnav{margin-top:16px}
+.hubnav .hn-in{max-width:var(--maxw);margin:0 auto;padding:0 18px}
+.hubnav .hn-tt{display:flex;align-items:center;gap:6px;margin:0 0 7px;
+  font-size:11.6px;font-weight:750;letter-spacing:-.01em;color:var(--muted)}
+.hubnav .hn-tt::before{content:"";width:14px;height:2px;border-radius:2px;background:var(--green-l)}
+.hubnav .hn-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.hubnav-link{position:relative;display:flex;align-items:center;justify-content:center;gap:5px;
+  min-height:46px;padding:6px 9px;border-radius:13px;border:1px solid rgba(21,94,54,.14);
+  background:linear-gradient(180deg,#fff 0%,#f7faf8 100%);color:var(--green-d);
+  font-size:clamp(11.8px,3.35vw,14.4px);font-weight:800;letter-spacing:-.045em;
+  text-decoration:none;white-space:nowrap;word-break:keep-all;
+  transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s ease,border-color .18s ease}
+.hubnav-link .hn-ar{position:relative;flex:0 0 auto;width:10px;height:10px;opacity:.45}
+.hubnav-link .hn-ar::before{content:"";position:absolute;left:0;top:2px;width:5px;height:5px;
+  border-top:1.4px solid currentColor;border-right:1.4px solid currentColor;transform:rotate(45deg)}
+.hubnav-link[aria-current="page"]{background:linear-gradient(180deg,#24795c 0%,#1a5a45 100%);
+  border-color:#155141;color:#fff;box-shadow:0 2px 8px rgba(21,81,65,.22);cursor:default}
+.hubnav-link[aria-current="page"]::before{content:"";flex:0 0 auto;width:5px;height:5px;
+  border-radius:50%;background:#fff;opacity:.95}
+.hubnav-link[aria-current="page"] .hn-ar{display:none}
+.hubnav-link:not([aria-current]):focus-visible{outline:2px solid var(--green);outline-offset:2px}
+@media(hover:hover){
+  .hubnav-link:not([aria-current]):hover{transform:translateY(-1px);border-color:rgba(31,107,82,.3);
+    box-shadow:0 2px 4px rgba(21,94,54,.06),0 8px 18px rgba(21,94,54,.10)}
+  .hubnav-link:not([aria-current]):hover .hn-ar{opacity:.9}
+}
+@media(min-width:600px){
+  .hubnav .hn-list{gap:10px;max-width:540px}
+  .hubnav-link{min-height:50px;font-size:15px;padding:6px 12px}
+  .hubnav-link .hn-ar{width:12px;height:12px}
+  .hubnav-link .hn-ar::before{left:1px;top:3px;width:5.5px;height:5.5px}
+}
+@media(prefers-reduced-motion:reduce){.hubnav-link{transition:none}}
+
 footer{margin-top:14px;padding:14px 0 22px;border-top:1px solid var(--line);background:#f0f2ee}
 footer .fw{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;
   max-width:var(--maxw);margin:0 auto;padding:0 18px}
@@ -351,6 +389,17 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   </div>
 </main>
 
+<nav class="hubnav" aria-label="권역 이동">
+  <div class="hn-in">
+    <p class="hn-tt" id="hubnav-tt">권역 이동</p>
+    <div class="hn-list">
+      <a class="hubnav-link" href="https://seosan-info.github.io/" aria-current="page">충남·세종<span class="sr"> · 현재 보고 있는 권역</span></a>
+      <a class="hubnav-link" href="https://seosan-info.github.io/jeonbuk/">전북<span class="hn-ar" aria-hidden="true"></span></a>
+      <a class="hubnav-link" href="https://seosan-info.github.io/jeonnam/">전남·광주<span class="hn-ar" aria-hidden="true"></span></a>
+    </div>
+  </div>
+</nav>
+
 <footer>
   <div class="fw">
     <span class="fl"><span class="fdot"></span>충남 통합생활정보 · 지역 11곳 · 네이버지도·카카오맵 교차확인</span>
@@ -386,7 +435,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
       if (!RAW_SEARCH || RAW_SEARCH === '?') return;
       var extra = RAW_SEARCH.replace(/^\?/, '');
       if (!extra) return;
-      var links = document.querySelectorAll('a.card[href]');
+      var links = document.querySelectorAll('a.card[href], a.hubnav-link[href]:not([aria-current])');
       for (var i = 0; i < links.length; i++){
         var a = links[i];
         var href = a.getAttribute('href');
