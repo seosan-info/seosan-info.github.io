@@ -84,4 +84,16 @@
   <sitemap>
     <loc>https://seosan-info.github.io/jeonnam/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/chungbuk/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/cheongju/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/chungju/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/jecheon/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
