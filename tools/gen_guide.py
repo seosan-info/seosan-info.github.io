@@ -263,6 +263,7 @@ class Site:
         self.info = site_info(repo, self.data)
         self.label = self.info["label"]
         self.title = self.info["title"]
+        self.display = re.split(r"\s+[—–|]\s+", self.title)[0].strip()
         self.about = self.info["about"]
         self.base = self.info["base"]
         self.updated = self.info["updated"]
@@ -414,7 +415,7 @@ def render_page(site: Site, path: str, title: str, desc: str, h1: str, lead: str
 <body>
 <header class="top"><div class="wrap">
 <a class="back" href="{back}">← {esc(site.label)} 생활정보 열기</a>
-<p class="site">{esc(site.title)}</p>
+<p class="site">{esc(getattr(site, "display", site.title))}</p>
 </div></header>
 <main><div class="wrap">
 <h1>{esc(h1)}</h1>
@@ -1385,15 +1386,15 @@ def build_hub(repo: Path, sites_dir: Path | None = None, dry=False):
     regions = json.loads(regions_file.read_text(encoding="utf-8"))["regions"]
     src = (repo / "index.html").read_text(encoding="utf-8")
     m = re.search(r"<title>(.*?)</title>", src, re.S)
-    label = re.sub(r"\s+", " ", m.group(1)).strip().split("|")[0].strip()
+    label = re.split(r"\s+[—–|]\s+", re.sub(r"\s+", " ", m.group(1)).strip())[0].strip()
     base = f"https://seosan-info.github.io/{repo.name}/" if repo.name != "seosan-info.github.io" else "https://seosan-info.github.io/"
     path = "guide/"
     tot = Counter()
     for r in regions:
         for k, v in r["counts"].items():
             tot[k] += v or 0
-    title = f"{label} 지역별 생활정보 가이드 — 병의원·약국 {fmt(tot['hospital'])}곳·나들이 {fmt(tot['trip'])}곳 | {label}"
-    desc = (f"{label} {len(regions)}개 지역의 병의원·약국·마트·운동·놀이터·아이 나들이·축제·할인·버스 정보를 "
+    title = f"{label} — 시내버스 시간표·야간병원·소아과·아이랑 갈만한곳·축제·할인 ({len(regions)}개 지역 생활정보)"
+    desc = (f"{label} {len(regions)}개 지역의 시내버스 시간표·야간병원·약국·소아과, 아이랑 갈 만한 곳·키즈카페, 축제·공연, 마트 휴무일·할인 정보를 "
             f"지역별·주제별 목록으로 모았습니다. 지역을 고르면 그 동네 전체 목록으로 바로 갑니다.")
     h1 = f"{label} 지역별 생활정보 가이드"
     lead = (f"{len(regions)}개 지역의 생활정보를 한자리에 모았습니다. 지역 이름을 누르면 그 동네 병의원·약국·마트·나들이 목록으로, "
@@ -1449,6 +1450,7 @@ def build_hub(repo: Path, sites_dir: Path | None = None, dry=False):
     fake = type("S", (), {})()
     fake.label = label
     fake.title = re.sub(r"\s+", " ", m.group(1)).strip()
+    fake.display = label
     fake.base = base
     fake.updated = ""
     fake.tab_title = lambda k: dict((a, b) for a, b, _ in TAB_DEF)[k]
