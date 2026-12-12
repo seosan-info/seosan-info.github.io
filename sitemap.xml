@@ -342,4 +342,16 @@
     <loc>https://seosan-info.github.io/dongducheon/sitemap.xml</loc>
     <lastmod>2026-12-12</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/bucheon/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/pyeongtaek/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/ansan/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
 </sitemapindex>
