@@ -126,4 +126,7 @@
   <sitemap>
     <loc>https://seosan-info.github.io/gyeongsan/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/gumi/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
