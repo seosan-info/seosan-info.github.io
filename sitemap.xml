@@ -208,6 +208,9 @@
     <loc>https://seosan-info.github.io/suwon/sitemap.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://seosan-info.github.io/incheon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://seosan-info.github.io/hotdeal/sitemap.xml</loc>
   </sitemap>
 </sitemapindex>
