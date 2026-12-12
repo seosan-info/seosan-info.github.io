@@ -357,4 +357,28 @@
   <sitemap>
     <loc>https://seosan-info.github.io/goheung/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/yangpyeong/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/gapyeong/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/yeoncheon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/cheorwon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/hongcheon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/namwon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/taean/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/yeongam/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
