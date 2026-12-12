@@ -147,4 +147,7 @@
   <sitemap>
     <loc>https://seosan-info.github.io/gyeongbuk/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/gyeongnam/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
