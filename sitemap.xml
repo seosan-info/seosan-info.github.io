@@ -396,4 +396,8 @@
   <sitemap>
     <loc>https://seosan-info.github.io/okcheon/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seocheon/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
 </sitemapindex>
