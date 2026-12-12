@@ -151,6 +151,9 @@
     <loc>https://seosan-info.github.io/gyeongju/sitemap.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://seosan-info.github.io/yeongcheon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://seosan-info.github.io/gyeongnam/sitemap.xml</loc>
   </sitemap>
   <sitemap>
@@ -200,6 +203,9 @@
   </sitemap>
   <sitemap>
     <loc>https://seosan-info.github.io/seogwipo/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/suwon/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://seosan-info.github.io/hotdeal/sitemap.xml</loc>
