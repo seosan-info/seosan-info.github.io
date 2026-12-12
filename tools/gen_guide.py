@@ -358,7 +358,8 @@ table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
 th{background:#fafbf8;font-size:12px;color:var(--ink2)}
 td.w{white-space:normal;min-width:120px}
-td.cell{white-space:normal;overflow-wrap:anywhere}
+td.cell{white-space:normal;overflow-wrap:anywhere;min-width:78px}
+td.cell b{white-space:nowrap}
 .sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
 .sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
 .sum b{color:var(--gold)}
@@ -414,7 +415,7 @@ def render_page(site: Site, path: str, title: str, desc: str, h1: str, lead: str
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="back" href="{back}">← {esc(site.label)} 생활정보 열기</a>
+<a class="back" href="{back}">← {esc(site.label if site.label.endswith("생활정보") else site.label + " 생활정보")} 열기</a>
 <p class="site">{esc(getattr(site, "display", site.title))}</p>
 </div></header>
 <main><div class="wrap">
