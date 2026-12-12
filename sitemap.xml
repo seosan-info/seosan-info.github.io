@@ -4,6 +4,9 @@
     <loc>https://seosan-info.github.io/sitemap-root.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://seosan-info.github.io/gyeonggi/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://seosan-info.github.io/seosancity/sitemap.xml</loc>
   </sitemap>
   <sitemap>
