@@ -381,4 +381,7 @@
   <sitemap>
     <loc>https://seosan-info.github.io/yeongam/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/geumsan/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
