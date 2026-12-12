@@ -314,4 +314,12 @@
     <loc>https://seosan-info.github.io/tongyeong/sitemap.xml</loc>
     <lastmod>2026-12-12</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/uiwang/sitemap.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/dongducheon/sitemap.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
 </sitemapindex>
