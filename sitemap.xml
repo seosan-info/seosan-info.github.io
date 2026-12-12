@@ -384,4 +384,16 @@
   <sitemap>
     <loc>https://seosan-info.github.io/geumsan/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/yecheon/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/yeonggwang/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/gochang/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/okcheon/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
