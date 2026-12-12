@@ -274,4 +274,16 @@
     <loc>https://seosan-info.github.io/anseong/sitemap.xml</loc>
     <lastmod>2026-12-12</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/hanam/sitemap.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/pocheon/sitemap.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/yeoju/sitemap.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
 </sitemapindex>
