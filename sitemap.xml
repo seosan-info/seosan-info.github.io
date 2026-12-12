@@ -85,6 +85,14 @@
     <loc>https://seosan-info.github.io/muan/sitemap.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://seosan-info.github.io/haenam/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/hwasun/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
+  <sitemap>
     <loc>https://seosan-info.github.io/jeonnam/sitemap.xml</loc>
   </sitemap>
   <sitemap>
@@ -164,6 +172,14 @@
   </sitemap>
   <sitemap>
     <loc>https://seosan-info.github.io/gyeongnam/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/geochang/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/haman/sitemap.xml</loc>
+    <lastmod>2026-12-13</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://seosan-info.github.io/sacheon-namhae/sitemap.xml</loc>
