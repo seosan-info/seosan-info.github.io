@@ -433,6 +433,11 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   box-shadow:0 1px 2px rgba(21,94,54,.05)}
 .qlink.hot{border-color:rgba(200,60,10,.22);background:linear-gradient(180deg,#fff6ef 0%,#ffeede 100%);color:#b0421a}
 @media(hover:hover){.qlink:hover{border-color:rgba(31,107,82,.3)}}
+/* 칩 줄은 카드와 같은 폭으로 가운데 (base .qlinks 규칙보다 뒤에 둬야 margin 이 산다) */
+.etc-wrap{margin:0 0 14px}
+@media(min-width:600px){
+  .qlinks{max-width:790px;margin-left:auto;margin-right:auto}
+}
 .card[data-r="daejeon"]{--c:#4267b2;--cb:rgba(66,103,178,.13);--ct:rgba(66,103,178,.055)}
 .card[data-r="hongseong"]{--c:#a35f24;--cb:rgba(163,95,36,.14);--ct:rgba(163,95,36,.06)}
 
