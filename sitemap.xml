@@ -180,9 +180,6 @@
     <lastmod>2026-12-13</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://seosan-info.github.io/sacheon-namhae/sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
     <loc>https://seosan-info.github.io/sacheon/sitemap.xml</loc>
     <lastmod>2026-12-13</lastmod>
   </sitemap>
@@ -412,6 +409,10 @@
   </sitemap>
   <sitemap>
     <loc>https://seosan-info.github.io/seoul-seocho/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/namhae/sitemap.xml</loc>
     <lastmod>2026-12-14</lastmod>
   </sitemap>
 </sitemapindex>
