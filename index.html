@@ -383,7 +383,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 .dealdock .db-cta{background:#0f172a!important;color:#fde047!important}
 
 /* ── 전국 대문 (2026-12-14 개편): 권역 카드 3열 + 구역 제목 ───────────────── */
-.sectt{display:flex;align-items:center;gap:6px;margin:0 0 7px;
+.sectt{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 7px;
   font-size:11.4px;font-weight:800;letter-spacing:-.01em;color:var(--muted)}
 .sectt::before{content:"";width:11px;height:2px;border-radius:2px;background:var(--green-l);flex:0 0 auto}
 .sectt .n{font-weight:800;color:var(--green-d)}
@@ -399,8 +399,8 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   box-shadow:0 1px 1px rgba(21,94,54,.04),0 3px 9px rgba(21,94,54,.06);
   text-decoration:none;overflow:hidden;transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s ease,border-color .18s ease}
 .hubcard .hm{flex:0 0 auto;width:19px;height:28px;display:block;color:var(--c);--hn-dim:#d7ded9}
-.hubcard b{display:block;font-size:clamp(12.6px,3.55vw,14px);font-weight:800;letter-spacing:-.045em;line-height:1.2;
-  color:var(--ink);white-space:nowrap;word-break:keep-all;text-align:center}
+.hubcard b{display:block;font-size:clamp(12.4px,3.5vw,14px);font-weight:800;letter-spacing:-.045em;line-height:1.16;
+  color:var(--ink);white-space:normal;word-break:keep-all;text-align:center}
 .hubcard span{display:block;font-size:10.6px;font-weight:750;letter-spacing:-.02em;color:var(--muted);line-height:1.15}
 .hubcard:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .hubcard:active{transform:translateY(0) scale(.98);box-shadow:0 1px 2px rgba(21,94,54,.07)}
@@ -419,6 +419,11 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   .regions{grid-template-columns:repeat(4,minmax(0,1fr))!important}
   .regions li:last-child:nth-child(odd){grid-column:auto;justify-content:flex-start}
   .regions li:last-child:nth-child(odd) .card{flex:1 1 auto}
+}
+@media(max-width:430px){
+  .hubcard b{font-size:12px}
+  .hubcard .hm{width:17px;height:25px}
+  .sectt .slink{flex:1 1 100%;margin-left:0;border-bottom:0;padding:1px 0 0}
 }
 .quick{margin:16px 0 2px}
 .qlinks{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
