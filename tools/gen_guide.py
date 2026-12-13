@@ -1474,16 +1474,94 @@ def build_hub(repo: Path, sites_dir: Path | None = None, dry=False):
     return [path], title
 
 
+# ────────────────────────────────────────────────────────── 전국 허브
+def build_nation(repo: Path, dry=False):
+    """전국 통합생활정보 대문(/)의 /guide/ — 권역 9곳을 한 장에.
+
+    tools/guide_hubs.json 의 권역 목록으로 만든다. (2026-12-14 대문 전국 개편)
+    """
+    hubs_file = repo / "tools" / "guide_hubs.json"
+    _d = json.loads(hubs_file.read_text(encoding="utf-8"))
+    hubs = _d["hubs"]
+    etc = _d.get("etc") or []
+    base = "https://seosan-info.github.io/"
+    path = "guide/"
+    nreg = sum(h.get("regions") or 0 for h in hubs) + len(etc)
+    nopen = sum(h.get("open") or 0 for h in hubs) + len(etc)
+    title = (f"전국 통합생활정보 — 권역별 지역 생활정보 가이드 "
+             f"(권역 {len(hubs)}곳 · 지역 {nreg}곳)")
+    desc = ("서울·경기·인천·강원·충남·충북·전북·전남·경북·경남 9개 권역의 지역 생활정보를 한자리에 모았습니다. "
+            "권역을 고르면 그 권역의 지역 목록으로, 지역 이름을 누르면 그 동네 병의원·약국·마트·나들이·축제·할인 목록으로 바로 갑니다.")
+    h1 = "전국 통합생활정보 권역별 가이드"
+    lead = (f"{len(hubs)}개 권역과 단독 운영 지역까지 지역 {nreg}곳의 생활정보를 나눠 두었습니다. 지금 열린 곳은 {nopen}곳입니다. "
+            "권역 허브에서 다시 지역을 고르면 병의원·약국·마트·아이 나들이·축제·할인 목록으로 바로 갑니다.")
+    body = ['<div class="scrollwrap"><table><thead><tr><th>권역</th><th>지역</th><th>열린 곳</th><th>가이드</th></tr></thead><tbody>']
+    for h in hubs:
+        open_txt = f"{h.get('open')}곳" if h.get("open") is not None else "-"
+        body.append(f'<tr><td class="cell"><a href="{esc(h["url"])}"><b>{esc(h["name"])}</b></a></td>'
+                    f'<td>{fmt(h.get("regions") or 0)}곳</td><td>{esc(open_txt)}</td>'
+                    f'<td><a href="{esc(h["url"])}guide/">목록</a></td></tr>')
+    body.append("</tbody></table></div>")
+    body.append("<h2>권역별로 보기</h2>")
+    for h in hubs:
+        body.append(f'<a class="card" href="{esc(h["url"])}"><b>{esc(h["name"])} 통합생활정보</b>'
+                    f'<span>지역 {fmt(h.get("regions") or 0)}곳 · 열린 곳 {esc(str(h.get("open")))}곳</span>')
+        if h.get("note"):
+            body.append(f'<span>{esc(h["note"])}</span>')
+        body.append("</a>")
+    if etc:
+        body.append("<h2>권역 허브 없이 바로 가는 곳</h2>")
+        body.append('<p class="links">' + "".join(
+            f'<a href="{esc(h["url"])}">{esc(h["name"])}</a>' for h in etc) + "</p>")
+        for h in etc:
+            body.append(f'<a class="card" href="{esc(h["url"])}"><b>{esc(h["name"])} 생활정보</b>'
+                        f'<span>{esc(h.get("note") or "")}</span></a>')
+    body.append("<h2>권역 허브 바로가기</h2>")
+    body.append('<p class="links">' + "".join(
+        f'<a href="{esc(h["url"])}">{esc(h["name"])}</a>' for h in hubs) + "</p>")
+    ld = [
+        breadcrumb_ld(None, [("전국 통합생활정보", base), ("권역별 가이드", base + path)]),
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": h1,
+            "url": base + path,
+            "hasPart": [{"@type": "CollectionPage", "name": h["name"], "url": h["url"]} for h in hubs],
+        },
+    ]
+    fake = type("S", (), {})()
+    fake.label = "전국 통합생활정보"
+    fake.title = title
+    fake.display = fake.label
+    fake.base = base
+    fake.updated = ""
+    fake.tab_title = lambda k: k
+    foot = [("🏠 전국 통합생활정보", base)] + [(f"{h['name']} 통합생활정보", h["url"]) for h in hubs] + \
+           [(h["name"], h["url"]) for h in etc]
+    html_text = render_page(fake, path, title, desc, h1, lead, "\n".join(body), ld,
+                            nav_items=(), foot_items=foot, back=base)
+    write_page(repo, path, html_text, dry=dry)
+    return [path], title
+
+
 # ────────────────────────────────────────────────────────── main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", default=None)
     ap.add_argument("--hub", action="store_true")
+    ap.add_argument("--nation", action="store_true")
     ap.add_argument("--sites-dir", default=None)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     repo = Path(args.repo).resolve() if args.repo else Path(__file__).resolve().parent.parent
+    if args.nation:
+        paths, title = build_nation(repo, dry=args.dry_run)
+        if args.check:
+            for r in verify(repo, paths):
+                print(r)
+        print(f"[nation] {title} → {paths}")
+        return
     if args.hub:
         paths, title = build_hub(repo, Path(args.sites_dir).resolve() if args.sites_dir else None, dry=args.dry_run)
         if args.check:

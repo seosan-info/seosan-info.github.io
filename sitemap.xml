@@ -398,4 +398,20 @@
     <loc>https://seosan-info.github.io/seocheon/sitemap.xml</loc>
     <lastmod>2026-12-13</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/hongseong/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-gangnam/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-seocho/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
 </sitemapindex>
