@@ -678,6 +678,19 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
     };
     if (deferredPrompt) go(); else awaitDeferred(1200).then(go);
   });
+
+  /* ── 앱 모드(홈 화면에 추가해서 연 경우)에서만 띠배너를 hotdeal/?app=1 로 (2026-12-13) ──
+     그 페이지에서만 카드가 intent:// 로 쿠팡 앱에 바로 넘어가고,
+     일반 브라우저 접속은 지금처럼 쿠팡 링크로 바로 간다. */
+  try {
+    var _hdApp = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
+      || navigator.standalone === true;
+    if (_hdApp){
+      var _hdDock = document.querySelector('.dealdock');
+      if (_hdDock && (_hdDock.getAttribute('href') || '').indexOf('seosan-info.github.io/hotdeal') !== -1)
+        _hdDock.setAttribute('href', 'https://seosan-info.github.io/hotdeal/?app=1');
+    }
+  } catch (e) {}
 })();
 </script>
 </body>
