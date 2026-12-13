@@ -415,4 +415,12 @@
     <loc>https://seosan-info.github.io/namhae/sitemap.xml</loc>
     <lastmod>2026-12-14</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-mapo/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-yongsan/sitemap.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+  </sitemap>
 </sitemapindex>
