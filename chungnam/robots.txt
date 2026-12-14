@@ -1,0 +1,10 @@
+# https://seosan-info.github.io/chungnam/  (충남·세종·대전 통합생활정보)
+# robots.txt는 호스트 루트(https://seosan-info.github.io/robots.txt)가 실제로 적용되는 파일입니다.
+# 이 파일은 /chungnam/ 경로를 직접 확인하는 요청(검증 도구 등)에서 404가 나지 않도록
+# 루트와 같은 형식으로 함께 두는 사본입니다.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://seosan-info.github.io/chungnam/sitemap.xml
+Sitemap: https://seosan-info.github.io/sitemap.xml
