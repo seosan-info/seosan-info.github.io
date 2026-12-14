@@ -4,17 +4,17 @@
    "key": "chungnam",
    "name": "충남·세종·대전",
    "url": "https://seosan-info.github.io/chungnam/",
-   "regions": 15,
-   "open": 15,
-   "note": "서산·성연·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종·대전·태안·금산·서천 (홍성은 준비 중)"
+   "regions": 16,
+   "open": 16,
+   "note": "서산·성연·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종·대전·홍성·태안·금산·서천"
   },
   {
    "key": "seoul",
    "name": "서울",
    "url": "https://seosan-info.github.io/seoul/",
    "regions": 25,
-   "open": 2,
-   "note": "자치구 25곳 중 서초·강남 열림, 나머지는 구축하는 대로 열립니다"
+   "open": 4,
+   "note": "자치구 25곳 중 서초·강남·마포·용산 열림, 나머지는 구축하는 대로 열립니다"
   },
   {
    "key": "gyeonggi",

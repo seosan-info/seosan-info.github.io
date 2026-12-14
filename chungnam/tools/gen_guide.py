@@ -99,7 +99,29 @@ def _extract_array(src: str, varname: str):
 
 def load_data(repo: Path) -> dict:
     src = (repo / "index.html").read_text(encoding="utf-8")
-    data = _extract_object(src)
+    # 2026-12-14: 대용량 DATA 를 data/site.js(window.SITE_DATA)로 분리한 사이트 대응
+    if "const DATA = window.SITE_DATA" in src:
+        f = repo / "data" / "site.js"
+        js = f.read_text(encoding="utf-8")
+        i = js.index("{")
+        depth = 0; instr = False; esc_ = False; end = None
+        for j in range(i, len(js)):
+            c = js[j]
+            if instr:
+                if esc_: esc_ = False
+                elif c == "\\": esc_ = True
+                elif c == '"': instr = False
+                continue
+            if c == '"': instr = True
+            elif c == "{": depth += 1
+            elif c == "}":
+                depth -= 1
+                if depth == 0:
+                    end = j + 1
+                    break
+        data = json.loads(js[i:end])
+    else:
+        data = _extract_object(src)
     # 병의원 데이터가 별도 파일로 분리된 사이트(iksan, jeongeup 등) 병합
     for m in re.finditer(r'<script src="([^"]*data-[^"]+\.js)"', src):
         f = repo / m.group(1)
