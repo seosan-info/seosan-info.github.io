@@ -439,6 +439,40 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 @media(min-width:600px){
   .qlinks{max-width:790px;margin-left:auto;margin-right:auto}
 }
+/* ── 🎁 오늘의 공짜 퀴즈·응모 바로가기 (2026-12-16 전국대문) ───────────────
+   · '권역 허브 없이 바로 가는 곳' 바로 아래, 390×844 첫 화면 안에 들어오는 얇은 강조 카드.
+   · 기존 권역 3×3 그리드·노란 띠배너와 겹치지 않게 별도 클래스(.quizlink)만 쓴다. */
+.quizlink{position:relative;display:flex;align-items:center;gap:10px;margin:0 0 16px;padding:10px 12px;
+  border-radius:14px;border:1px solid rgba(202,138,4,.36);
+  background:radial-gradient(120% 170% at 0% 0%, #fff8dc 0%, rgba(255,255,255,0) 62%),
+    linear-gradient(92deg,#fffcf1 0%,#fff1c4 58%,#ffe08a 100%);
+  box-shadow:0 1px 1px rgba(146,94,8,.07),0 5px 14px rgba(202,138,4,.15);
+  text-decoration:none;color:#5c3b09;overflow:hidden;
+  transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s ease,border-color .18s ease}
+.quizlink .ql-ic{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;
+  background:#fff;font-size:18px;line-height:1;
+  box-shadow:0 1px 2px rgba(146,94,8,.14),inset 0 0 0 1px rgba(202,138,4,.2)}
+.quizlink .ql-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+.quizlink .ql-tx b{display:block;font-size:14px;font-weight:800;letter-spacing:-.04em;line-height:1.28;
+  color:#472d05;word-break:keep-all}
+.quizlink .ql-tx span{display:block;font-size:11px;font-weight:700;letter-spacing:-.02em;line-height:1.3;
+  color:#8a6208;word-break:keep-all}
+.quizlink .ql-go{flex:0 0 auto;display:grid;place-items:center;width:26px;height:26px;border-radius:999px;
+  background:#8a5a06;color:#fff;font-size:14px;font-weight:800;line-height:1}
+.quizlink:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.quizlink:active{transform:translateY(0) scale(.985);box-shadow:0 1px 2px rgba(146,94,8,.1)}
+@media(hover:hover){
+  .quizlink:hover{transform:translateY(-2px);border-color:rgba(202,138,4,.55);
+    box-shadow:0 2px 4px rgba(146,94,8,.08),0 11px 24px rgba(202,138,4,.2)}
+  .quizlink:hover .ql-go{background:#6d4604}
+}
+@media(min-width:600px){
+  .quizlink{width:100%;max-width:790px;margin-left:auto;margin-right:auto}
+  .quizlink .ql-ic{width:40px;height:40px;font-size:21px;border-radius:12px}
+  .quizlink .ql-tx b{font-size:16px}
+  .quizlink .ql-tx span{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.quizlink{transition:none}}
 .card[data-r="daejeon"]{--c:#4267b2;--cb:rgba(66,103,178,.13);--ct:rgba(66,103,178,.055)}
 .card[data-r="hongseong"]{--c:#a35f24;--cb:rgba(163,95,36,.14);--ct:rgba(163,95,36,.06)}
 
@@ -548,6 +582,12 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
       <a class="qlink" href="https://seosan-info.github.io/seogwipo/">서귀포</a>
     </div>
   </section>
+
+  <a class="quizlink" href="https://seosan-info.github.io/free-quiz/" aria-label="🎁 오늘의 공짜 퀴즈·응모 바로가기">
+    <span class="ql-ic" aria-hidden="true">🎁</span>
+    <span class="ql-tx"><b>오늘의 공짜 퀴즈·응모</b><span>로그인 없이 3분 · 커피·기프티콘 경품</span></span>
+    <span class="ql-go" aria-hidden="true">→</span>
+  </a>
 
   <div class="regions-wrap">
     <p class="sectt">충남·세종·대전 지역 <span class="n">16곳</span> <a class="slink" href="https://seosan-info.github.io/chungnam/">충남 허브 →</a></p>
