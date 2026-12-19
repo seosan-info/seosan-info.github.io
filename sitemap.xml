@@ -539,4 +539,16 @@
     <loc>https://seosan-info.github.io/seoul-dongdaemun/sitemap.xml</loc>
     <lastmod>2026-12-19</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daejeon-daedeok/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daejeon-donggu/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daejeon-junggu/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
 </sitemapindex>
