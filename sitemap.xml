@@ -551,4 +551,24 @@
     <loc>https://seosan-info.github.io/daejeon-junggu/sitemap.xml</loc>
     <lastmod>2026-12-19</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-jungnang/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-seongbuk/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-gangbuk/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-dobong/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-nowon/sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
 </sitemapindex>
