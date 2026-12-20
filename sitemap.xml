@@ -579,4 +579,20 @@
     <loc>https://seosan-info.github.io/seoul-nowon/sitemap.xml</loc>
     <lastmod>2026-12-19</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daegu-seogu/sitemap.xml</loc>
+    <lastmod>2026-12-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daegu-namgu/sitemap.xml</loc>
+    <lastmod>2026-12-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daegu-bukgu/sitemap.xml</loc>
+    <lastmod>2026-12-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daegu-suseong/sitemap.xml</loc>
+    <lastmod>2026-12-20</lastmod>
+  </sitemap>
 </sitemapindex>
