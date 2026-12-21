@@ -651,4 +651,24 @@
     <loc>https://seosan-info.github.io/seoul-yeongdeungpo/sitemap.xml</loc>
     <lastmod>2026-12-21</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/incheon-junggu/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/incheon-donggu/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/incheon-michuhol/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/incheon-namdong/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/incheon-yeonsu/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
 </sitemapindex>
