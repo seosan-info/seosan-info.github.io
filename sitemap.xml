@@ -595,4 +595,20 @@
     <loc>https://seosan-info.github.io/daegu-suseong/sitemap.xml</loc>
     <lastmod>2026-12-20</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daegu-dalseo/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/daegu-dalseong/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seongju/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/cheongdo/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
 </sitemapindex>
