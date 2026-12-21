@@ -635,4 +635,20 @@
     <loc>https://seosan-info.github.io/seoul-songpa/sitemap.xml</loc>
     <lastmod>2026-12-21</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seodaemun/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-eunpyeong/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-yangcheon/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://seosan-info.github.io/seoul-yeongdeungpo/sitemap.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
 </sitemapindex>
