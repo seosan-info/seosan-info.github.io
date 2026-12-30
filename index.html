@@ -530,8 +530,48 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 <meta name="google-site-verification" content="LnQcZxpckdjcC6m1n7itm77sTdT8FqLbrXxszqJqA2k" />
 <meta name="naver-site-verification" content="01f150ed731255cdedc901c8637d83a8ed151143" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "전국 통합생활정보", "url": "https://seosan-info.github.io/", "description": "서울·경기·인천·강원·충남·충북·전북·전남·경북·경남 권역별 지역 생활정보 허브입니다. 시내버스 시간표, 야간·휴일 병원·약국, 아이랑 갈 만한 곳, 축제·공연, 마트 휴무일·할인을 지역별로 모았습니다.", "inLanguage": "ko-KR", "hasPart": [{"@type": "CollectionPage", "name": "충남·세종·대전 통합생활정보", "url": "https://seosan-info.github.io/chungnam/"}, {"@type": "CollectionPage", "name": "서울 통합생활정보", "url": "https://seosan-info.github.io/seoul/"}, {"@type": "CollectionPage", "name": "경기·인천 통합생활정보", "url": "https://seosan-info.github.io/gyeonggi/"}, {"@type": "CollectionPage", "name": "강원 통합생활정보", "url": "https://seosan-info.github.io/gangwon/"}, {"@type": "CollectionPage", "name": "충북 통합생활정보", "url": "https://seosan-info.github.io/chungbuk/"}, {"@type": "CollectionPage", "name": "전북 통합생활정보", "url": "https://seosan-info.github.io/jeonbuk/"}, {"@type": "CollectionPage", "name": "전남·광주 통합생활정보", "url": "https://seosan-info.github.io/jeonnam/"}, {"@type": "CollectionPage", "name": "경북 통합생활정보", "url": "https://seosan-info.github.io/gyeongbuk/"}, {"@type": "CollectionPage", "name": "경남 통합생활정보", "url": "https://seosan-info.github.io/gyeongnam/"}]}</script>
+<style id="holybar-css">
+/* ── 신정·공휴일 안내 배너 (2026-12-30) — 쿠팡 특가 띠 위, 2줄 컴팩트 ─────
+   · 2027년 평일 공휴일 12개 구간(2일 전 ~ 연휴 끝날, KST)에만 자동 노출
+   · 클릭하면 별도 페이지 없이 아래 '권역 고르기'(#hubs-tt)로 스크롤 */
+.holybar{display:block;text-decoration:none;color:#123c46;
+  background:linear-gradient(112deg,#e6f2ff 0%,#eef6f0 55%,#fdf1de 100%);border-bottom:1px solid #cfdfe9}
+.holybar[hidden]{display:none}
+.holybar .hb-in{max-width:var(--maxw);margin:0 auto;padding:8px 12px;display:flex;align-items:center;gap:9px}
+.holybar .hb-ic{flex:0 0 auto;font-size:20px;line-height:1}
+.holybar .hb-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+.holybar .hb-t{display:block;font-size:12.6px;font-weight:850;letter-spacing:-.035em;line-height:1.3;
+  color:#0f3d52;word-break:keep-all}
+.holybar .hb-s{display:block;font-style:normal;font-size:10.7px;font-weight:600;letter-spacing:-.02em;
+  line-height:1.34;color:#54655f;word-break:keep-all}
+.holybar .hb-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;height:28px;padding:0 10px;
+  border-radius:999px;background:#1f6b52;color:#fff;font-size:11.2px;font-weight:850;
+  letter-spacing:-.02em;white-space:nowrap}
+.holybar:active{transform:translateY(1px)}
+.holybar:focus-visible{outline:3px solid #1f6b52;outline-offset:-3px}
+@media(max-width:400px){
+  .holybar .hb-in{padding:7px 10px;gap:8px}
+  .holybar .hb-t{font-size:12px}
+  .holybar .hb-s{font-size:10.4px}
+  .holybar .hb-go{padding:0 8px;font-size:10.6px}
+}
+#hubs-tt{scroll-margin-top:58px}
+.hubs-wrap.hbhit{animation:hbPulse 1.1s ease-out 1;border-radius:14px}
+@keyframes hbPulse{0%{box-shadow:0 0 0 0 rgba(31,107,82,.38)}100%{box-shadow:0 0 0 16px rgba(31,107,82,0)}}
+@media(prefers-reduced-motion:reduce){.hubs-wrap.hbhit{animation:none}}
+</style>
 </head>
 <body>
+<a class="holybar" id="holybar" href="#hubs-tt" aria-label="신정 · 1월 1일(금) 문 여는 약국·병원, 나가기 전에 확인하세요 — 권역 고르기로 이동">
+  <span class="hb-in">
+    <span class="hb-ic" aria-hidden="true">🎆</span>
+    <span class="hb-tx">
+      <b class="hb-t">1월 1일(금) 문 여는 약국·병원, 나가기 전에 확인하세요</b>
+      <i class="hb-s">내 지역 고르기 → 병의원·약국 탭에서 일·공휴일 필터 켜기. 출발 전 전화 확인이 제일 확실해요.</i>
+    </span>
+    <span class="hb-go" aria-hidden="true">지역 고르기 <span aria-hidden="true">→</span></span>
+  </span>
+</a>
 
 <a class="dealdock" data-hotdeal-topbar="1" href="https://seosan-info.github.io/hotdeal/" target="_blank" rel="noopener noreferrer" aria-label="오늘만 이 가격! 실시간 쿠팡 특가 (새 탭)">
   <span class="dl-in"><b><span aria-hidden="true">📢</span> <span class="dt-tx">오늘만 이 가격! 실시간 쿠팡 특가</span> <span class="db-cta">구경하기 <span aria-hidden="true">→</span></span></b></span>
@@ -989,6 +1029,51 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
       } catch (e) {}
     }
     copyShare(text);
+  });
+})();
+</script>
+<script id="holybar-js">
+/* ── 홈 신정·공휴일 안내 배너 (2026-12-30) ─────────────────────────────────
+   · 2027년 평일 공휴일 12개 구간(2일 전 ~ 연휴 끝날, KST)에만 보인다. 5/3(월)은 노동절 우선.
+   · 클릭하면 별도 페이지 없이 홈의 권역 고르기(#hubs-tt)로 스크롤. 미리 보기는 ?holy=1 */
+(function(){
+  var K = [
+    [20261230, 20270101, "🎆", "신정", "1월 1일(금) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270204, 20270209, "🧧", "설", "2월 6일(토) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270227, 20270301, "🇰🇷", "3·1절", "3월 1일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270501, 20270503, "🌷", "노동절", "5월 3일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270503, 20270505, "🎈", "어린이날", "5월 5일(수) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270511, 20270513, "🪷", "부처님 오신 날", "5월 13일(목) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270717, 20270719, "📜", "제헌절", "7월 19일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270814, 20270816, "🇰🇷", "광복절", "8월 16일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20270912, 20270916, "🌕", "추석", "9월 15일(수) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20271002, 20271004, "🇰🇷", "개천절", "10월 4일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20271009, 20271011, "📜", "한글날", "10월 11일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
+    [20271223, 20271227, "🎄", "크리스마스", "12월 27일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"]
+  ];
+  function hlDay(ms){ var d = new Date(ms + 9 * 3600e3); return d.getUTCFullYear() * 10000 + (d.getUTCMonth() + 1) * 100 + d.getUTCDate(); }
+  function hlPick(ms){ var k = hlDay(ms); for (var j = 0; j < K.length; j++){ if (k >= K[j][0] && k <= K[j][1]) return K[j]; } return null; }
+  function hlNext(ms){ var k = hlDay(ms); for (var j = 0; j < K.length; j++){ if (k < K[j][0]) return K[j]; } return K[K.length - 1]; }
+  window.holyBarPick = function(d){ return hlPick(d && d.getTime ? d.getTime() : +d); };
+  var el = document.getElementById('holybar');
+  if (!el) return;
+  var now = Date.now();
+  var h = hlPick(now);
+  var forced = /[?&]holy=1(&|$)/.test(location.search || '');
+  if (!h && !forced){ if (el.parentNode) el.parentNode.removeChild(el); return; }
+  if (!h) h = hlNext(now);
+  var ic = el.querySelector('.hb-ic'), tt = el.querySelector('.hb-t');
+  if (ic) ic.textContent = h[2];
+  if (tt) tt.textContent = h[4];
+  el.setAttribute('aria-label', h[3] + ' · ' + h[4] + ' — 권역 고르기로 이동');
+  el.addEventListener('click', function(ev){
+    var t = document.getElementById('hubs-tt') || document.querySelector('.hubs-wrap');
+    if (!t) return;
+    ev.preventDefault();
+    try { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { t.scrollIntoView(); }
+    try { history.replaceState(null, '', location.pathname + location.search + '#hubs-tt'); } catch (e) {}
+    var wrap = document.querySelector('.hubs-wrap');
+    if (wrap){ wrap.classList.remove('hbhit'); void wrap.offsetWidth; wrap.classList.add('hbhit'); }
   });
 })();
 </script>
