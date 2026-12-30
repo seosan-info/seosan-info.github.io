@@ -3,7 +3,7 @@
   {
    "key": "chungnam",
    "name": "충남·세종·대전",
-   "url": "https://seosan-info.github.io/chungnam/",
+   "url": "https://today-local.com/chungnam/",
    "regions": 16,
    "open": 16,
    "note": "서산·성연·당진·내포·예산·보령·아산·천안·논산·부여·공주·세종·대전·홍성·태안·금산·서천"
@@ -11,7 +11,7 @@
   {
    "key": "seoul",
    "name": "서울",
-   "url": "https://seosan-info.github.io/seoul/",
+   "url": "https://today-local.com/seoul/",
    "regions": 25,
    "open": 4,
    "note": "자치구 25곳 중 서초·강남·마포·용산 열림, 나머지는 구축하는 대로 열립니다"
@@ -19,7 +19,7 @@
   {
    "key": "gyeonggi",
    "name": "경기·인천",
-   "url": "https://seosan-info.github.io/gyeonggi/",
+   "url": "https://today-local.com/gyeonggi/",
    "regions": 32,
    "open": 32,
    "note": "인천·수원·용인·고양·화성·성남·부천·남양주·안산·평택 등 32곳"
@@ -27,7 +27,7 @@
   {
    "key": "gangwon",
    "name": "강원",
-   "url": "https://seosan-info.github.io/gangwon/",
+   "url": "https://today-local.com/gangwon/",
    "regions": 8,
    "open": 8,
    "note": "원주·춘천·강릉·동해·삼척·속초·양양·평창·정선·홍천·철원"
@@ -35,7 +35,7 @@
   {
    "key": "chungbuk",
    "name": "충북",
-   "url": "https://seosan-info.github.io/chungbuk/",
+   "url": "https://today-local.com/chungbuk/",
    "regions": 6,
    "open": 6,
    "note": "청주·충주·제천·음성·진천·옥천"
@@ -43,7 +43,7 @@
   {
    "key": "jeonbuk",
    "name": "전북",
-   "url": "https://seosan-info.github.io/jeonbuk/",
+   "url": "https://today-local.com/jeonbuk/",
    "regions": 9,
    "open": 9,
    "note": "전주·익산·군산·완주·정읍·김제·남원·고창·진안·무주"
@@ -51,7 +51,7 @@
   {
    "key": "jeonnam",
    "name": "전남·광주",
-   "url": "https://seosan-info.github.io/jeonnam/",
+   "url": "https://today-local.com/jeonnam/",
    "regions": 12,
    "open": 12,
    "note": "광주·순천·여수·목포·광양·나주·무안·해남·화순·고흥·영암·영광"
@@ -59,7 +59,7 @@
   {
    "key": "gyeongbuk",
    "name": "경북",
-   "url": "https://seosan-info.github.io/gyeongbuk/",
+   "url": "https://today-local.com/gyeongbuk/",
    "regions": 13,
    "open": 13,
    "note": "포항·구미·경산·경주·안동·예천·김천·칠곡·영주·영천·상주·영덕·울진·문경"
@@ -67,7 +67,7 @@
   {
    "key": "gyeongnam",
    "name": "경남",
-   "url": "https://seosan-info.github.io/gyeongnam/",
+   "url": "https://today-local.com/gyeongnam/",
    "regions": 12,
    "open": 12,
    "note": "창원·김해·양산·진주·거제·통영·사천·남해·밀양·함안·거창·창녕"
@@ -77,7 +77,7 @@
   {
    "key": "busan",
    "name": "부산",
-   "url": "https://seosan-info.github.io/busan/",
+   "url": "https://today-local.com/busan/",
    "regions": 1,
    "open": 1,
    "note": "부산광역시 단독 사이트"
@@ -85,7 +85,7 @@
   {
    "key": "daegu",
    "name": "대구",
-   "url": "https://seosan-info.github.io/daegu/",
+   "url": "https://today-local.com/daegu/",
    "regions": 1,
    "open": 1,
    "note": "대구광역시 단독 사이트"
@@ -93,7 +93,7 @@
   {
    "key": "ulsan",
    "name": "울산",
-   "url": "https://seosan-info.github.io/ulsan/",
+   "url": "https://today-local.com/ulsan/",
    "regions": 1,
    "open": 1,
    "note": "울산광역시 단독 사이트"
@@ -101,7 +101,7 @@
   {
    "key": "jeju",
    "name": "제주",
-   "url": "https://seosan-info.github.io/jeju/",
+   "url": "https://today-local.com/jeju/",
    "regions": 1,
    "open": 1,
    "note": "제주시 단독 사이트"
@@ -109,7 +109,7 @@
   {
    "key": "seogwipo",
    "name": "서귀포",
-   "url": "https://seosan-info.github.io/seogwipo/",
+   "url": "https://today-local.com/seogwipo/",
    "regions": 1,
    "open": 1,
    "note": "서귀포시 단독 사이트"
