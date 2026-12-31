@@ -1510,8 +1510,7 @@ def build_nation(repo: Path, dry=False):
     path = "guide/"
     nreg = sum(h.get("regions") or 0 for h in hubs) + len(etc)
     nopen = sum(h.get("open") or 0 for h in hubs) + len(etc)
-    title = (f"전국 통합생활정보 — 권역별 지역 생활정보 가이드 "
-             f"(권역 {len(hubs)}곳 · 지역 {nreg}곳)")
+    title = (f"전국 통합생활정보 가이드 — 권역 {len(hubs)}곳 지역별 시내버스·병원·마트·나들이 목록")
     desc = ("서울·경기·인천·강원·충남·충북·전북·전남·경북·경남 9개 권역의 지역 생활정보를 한자리에 모았습니다. "
             "권역을 고르면 그 권역의 지역 목록으로, 지역 이름을 누르면 그 동네 병의원·약국·마트·나들이·축제·할인 목록으로 바로 갑니다.")
     h1 = "전국 통합생활정보 권역별 가이드"
