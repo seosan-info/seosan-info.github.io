@@ -33,10 +33,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6b52'/%3E%3Cpath d='M32 14c-8 0-13 5.5-13 12.5C19 37 32 50 32 50s13-13 13-23.5C45 19.5 40 14 32 14Z' fill='%23fff' opacity='.92'/%3E%3Ccircle cx='32' cy='26' r='4.4' fill='%231f6b52'/%3E%3C/svg%3E">
 <style>
 :root{
-  --ink:#16211c; --ink2:#3d4a44; --muted:#79847e; --muted2:#9aa49e;
+  --ink:#16211c; --ink2:#3d4a44; --muted:#5a6660; --muted2:#636f68;
   --paper:#fff; --bg:#f5f6f2; --line:#e3e7e1; --line2:#edf0ea;
   --green:#1f6b52; --green-d:#155141; --green-s:#e8f2ec; --green-l:#c6ded2;
-  --gold:#a97512; --gold-s:#fbf2dd;
+  --gold:#8a5f0c; --gold-s:#fbf2dd;
   --sh1:0 1px 2px rgba(22,33,28,.05), 0 2px 8px rgba(22,33,28,.04);
   --sh2:0 2px 6px rgba(22,33,28,.06), 0 14px 30px rgba(22,33,28,.08);
   --sh3:0 20px 44px rgba(22,33,28,.13);
@@ -57,6 +57,8 @@ body{
 }
 a{color:inherit}
 img{max-width:100%}
+/* 2027-01-01 디자인 점검: 키보드 포커스 공통 표시(개별 :focus-visible 규칙이 있으면 그쪽이 우선) */
+a:focus-visible,button:focus-visible,summary:focus-visible,[role="button"]:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 18px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
@@ -217,6 +219,7 @@ main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bo
   .card:hover .ar{transform:translateY(-50%) translateX(2px)}
 }
 @media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
   .card,.card::before,.card .ar{transition:none}
 }
 
@@ -482,7 +485,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 .card.soon b{color:var(--ink2);opacity:.82}
 .card.soon::before{opacity:.28}
 .card .soonp{position:absolute;right:7px;top:50%;transform:translateY(-50%);
-  font-size:9.6px;font-weight:800;letter-spacing:-.02em;color:#8b938d;background:#eef0ea;
+  font-size:9.6px;font-weight:800;letter-spacing:-.02em;color:#5a6660;background:#eef0ea;
   border-radius:999px;padding:2px 6px;line-height:1.2;white-space:nowrap}
 .card.soon{padding-right:46px}
 @media(min-width:900px){.card .soonp{font-size:10.4px;padding:2px 7px}.card.soon{padding-right:56px}}
