@@ -4,6 +4,9 @@
     <loc>https://today-local.com/sitemap-root.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://today-local.com/chungnam/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://today-local.com/gyeonggi/sitemap.xml</loc>
   </sitemap>
   <sitemap>
