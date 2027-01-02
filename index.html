@@ -398,8 +398,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 .hubcard{position:relative;flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;
   gap:2px;min-height:78px;padding:9px 6px 8px;border-radius:14px;
   border:1px solid rgba(21,94,54,.13);
-  background:radial-gradient(122% 132% at -10% -24%, rgba(31,107,82,.05) 0%, rgba(255,255,255,0) 62%),
-    linear-gradient(180deg,#fff 0%,#f7faf8 100%);
+  background:linear-gradient(180deg,#fff 0%,#f7faf8 100%);
   box-shadow:0 1px 1px rgba(21,94,54,.04),0 3px 9px rgba(21,94,54,.06);
   text-decoration:none;overflow:hidden;transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s ease,border-color .18s ease}
 .hubcard .hm{flex:0 0 auto;width:19px;height:28px;display:block;color:var(--c);--hn-dim:#d7ded9}
@@ -447,8 +446,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
    · 기존 권역 3×3 그리드·노란 띠배너와 겹치지 않게 별도 클래스(.quizlink)만 쓴다. */
 .quizlink{position:relative;display:flex;align-items:center;gap:10px;margin:0 0 16px;padding:10px 12px;
   border-radius:14px;border:1px solid rgba(202,138,4,.36);
-  background:radial-gradient(120% 170% at 0% 0%, #fff8dc 0%, rgba(255,255,255,0) 62%),
-    linear-gradient(92deg,#fffcf1 0%,#fff1c4 58%,#ffe08a 100%);
+  background:linear-gradient(180deg,#fffdf6 0%,#fff0c2 100%);
   box-shadow:0 1px 1px rgba(146,94,8,.07),0 5px 14px rgba(202,138,4,.15);
   text-decoration:none;color:#5c3b09;overflow:hidden;
   transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s ease,border-color .18s ease}
@@ -485,7 +483,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 .card.soon b{color:var(--ink2);opacity:.82}
 .card.soon::before{opacity:.28}
 .card .soonp{position:absolute;right:7px;top:50%;transform:translateY(-50%);
-  font-size:9.6px;font-weight:800;letter-spacing:-.02em;color:#5a6660;background:#eef0ea;
+  font-size:10.2px;font-weight:800;letter-spacing:-.02em;color:#5a6660;background:#eef0ea;
   border-radius:999px;padding:2px 6px;line-height:1.2;white-space:nowrap}
 .card.soon{padding-right:46px}
 @media(min-width:900px){.card .soonp{font-size:10.4px;padding:2px 7px}.card.soon{padding-right:56px}}
@@ -529,6 +527,20 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 .shfall-btn{flex:1 1 auto;height:42px;border:0;border-radius:12px;background:var(--green,#1f6b52);color:#fff;
   font:inherit;font-size:13px;font-weight:800;letter-spacing:-.03em;cursor:pointer}
 .shfall-btn.ghost{background:#eef4ef;color:var(--green-d,#155141)}
+
+/* ── 2027-01-02 P3: 할인 띠 반짝임 제거(정적) · 탭/배지 이모지 SVG 보조 ── */
+.dealdock::after,.dealdock .db-cta::after{content:none!important;display:none!important;animation:none!important}
+.dealdock .db-cta{animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  .dealdock::after,.dealdock .db-cta::after{content:none!important;display:none!important;animation:none!important}
+  .dealdock .db-cta{animation:none!important}
+}
+.dealdock .dl-ic{width:14px;height:14px;flex:0 0 auto;vertical-align:-2px}
+.hero-install .hi-ic{display:inline-flex;align-items:center}
+.hero-install .hi-ic svg{width:12.5px;height:12.5px;display:block}
+.quizlink .ql-ic svg{width:18px;height:18px;display:block;color:#8a5a06}
+@media(min-width:600px){.quizlink .ql-ic svg{width:21px;height:21px}}
+.qlink svg{width:13px;height:13px;flex:0 0 auto}
 </style>
 <meta name="google-site-verification" content="LnQcZxpckdjcC6m1n7itm77sTdT8FqLbrXxszqJqA2k" />
 <meta name="naver-site-verification" content="01f150ed731255cdedc901c8637d83a8ed151143" />
@@ -539,7 +551,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
    · 정적 HTML 은 hidden(display:none), 2027년 평일 공휴일 11개 구간(2일 전 ~ 연휴 끝날, KST)에만 JS 가 채워 노출
    · 클릭하면 별도 페이지 없이 아래 '권역 고르기'(#hubs-tt)로 스크롤 */
 .holybar{display:block;text-decoration:none;color:#123c46;
-  background:linear-gradient(112deg,#e6f2ff 0%,#eef6f0 55%,#fdf1de 100%);border-bottom:1px solid #cfdfe9}
+  background:linear-gradient(180deg,#eef6f1 0%,#f7faf8 100%);border-bottom:1px solid #cfdfe9}
 .holybar[hidden]{display:none}
 .holybar .hb-in{max-width:var(--maxw);margin:0 auto;padding:8px 12px;display:flex;align-items:center;gap:9px}
 .holybar .hb-ic{flex:0 0 auto;font-size:20px;line-height:1}
@@ -578,7 +590,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 </a>
 
 <a class="dealdock" data-hotdeal-topbar="1" href="https://today-local.com/hotdeal/" target="_blank" rel="noopener noreferrer" aria-label="오늘만 이 가격! 실시간 쿠팡 특가 (새 탭)">
-  <span class="dl-in"><b><span aria-hidden="true">📢</span> <span class="dt-tx">오늘만 이 가격! 실시간 쿠팡 특가</span> <span class="db-cta">구경하기 <span aria-hidden="true">→</span></span></b></span>
+  <span class="dl-in"><b><svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5v3a1 1 0 0 0 1 1h2.2L12 18V6L7.2 9.5H5a1 1 0 0 0-1 1Z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18.2 6.7a7.4 7.4 0 0 1 0 10.6"/></svg> <span class="dt-tx">오늘만 이 가격! 실시간 쿠팡 특가</span> <span class="db-cta">구경하기 <span aria-hidden="true">→</span></span></b></span>
 </a>
 
 <header class="hero" id="top">
@@ -591,7 +603,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
       <div class="hero-titlerow">
         <h1><span class="mark">전국 통합생활정보</span></h1>
         <div class="hero-acts">
-          <button class="install hero-install" id="installBtn" type="button" aria-label="홈 화면에 추가"><span class="hi-ic" aria-hidden="true">📲</span><span class="hi-tx">홈 화면 추가</span><span class="hi-st" aria-hidden="true">설치</span></button>
+          <button class="install hero-install" id="installBtn" type="button" aria-label="홈 화면에 추가"><span class="hi-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6.6" y="2.6" width="10.8" height="18.8" rx="2.4"/><path d="M12 7.4v6.6"/><path d="m9.2 11.3 2.8 2.8 2.8-2.8"/></svg></span><span class="hi-tx">홈 화면 추가</span><span class="hi-st" aria-hidden="true">설치</span></button>
           <button class="hero-share" id="heroShare" type="button" aria-label="공유하기" title="공유하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.2" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18.8" r="2.6"/><path d="M8.35 10.75 15.65 6.45"/><path d="M8.35 13.25l7.3 4.3"/></svg></button>
         </div>
       </div>
@@ -624,8 +636,8 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
     </div>
   </section>
 
-  <a class="quizlink" href="https://today-local.com/free-quiz/" aria-label="🎁 오늘의 공짜 퀴즈·응모 바로가기">
-    <span class="ql-ic" aria-hidden="true">🎁</span>
+  <a class="quizlink" href="https://today-local.com/free-quiz/" aria-label="오늘의 공짜 퀴즈·응모 바로가기">
+    <span class="ql-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.4" y="9.2" width="17.2" height="11.4" rx="1.8"/><path d="M3.4 13h17.2"/><path d="M12 9.2v11.4"/><path d="M12 9.2C10.6 5.6 6.4 5.2 6.4 7.8c0 1.4 1.4 1.4 5.6 1.4Z"/><path d="M12 9.2c1.4-3.6 5.6-4 5.6-1.4 0 1.4-1.4 1.4-5.6 1.4Z"/></svg></span>
     <span class="ql-tx"><b>오늘의 공짜 퀴즈·응모</b><span>로그인 없이 3분 · 커피·기프티콘 경품</span></span>
     <span class="ql-go" aria-hidden="true">→</span>
   </a>
@@ -633,7 +645,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   <div class="quick">
     <p class="sectt">할인·핫딜 <span class="n">바로가기</span></p>
     <div class="qlinks">
-      <a class="qlink hot" href="https://today-local.com/hotdeal/">🔥 오늘의 실시간핫딜 <span aria-hidden="true">→</span></a>
+      <a class="qlink hot" href="https://today-local.com/hotdeal/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1.6 3.2-.9 4.6-.9 6.8 0 1-.7 1.8-1.7 1.8-1 0-1.8-.9-1.8-2.2C6 11.2 5 13.5 5 15.4 5 18.6 8 21 12 21s7-2.6 7-6c0-3.6-2.6-6.8-7-12Z"/></svg> 오늘의 실시간핫딜 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </main>
