@@ -535,8 +535,8 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 <meta name="naver-site-verification" content="cbfb5a3fddeb57e8dd20f1b76f4706a4658f61bf" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "전국 통합생활정보", "url": "https://today-local.com/", "description": "서울·경기·인천·강원·충남·충북·전북·전남·경북·경남 권역별 지역 생활정보 허브입니다. 시내버스 시간표, 야간·휴일 병원·약국, 아이랑 갈 만한 곳, 축제·공연, 마트 휴무일·할인을 지역별로 모았습니다.", "inLanguage": "ko-KR", "hasPart": [{"@type": "CollectionPage", "name": "충남·세종·대전 통합생활정보", "url": "https://today-local.com/chungnam/"}, {"@type": "CollectionPage", "name": "서울 통합생활정보", "url": "https://today-local.com/seoul/"}, {"@type": "CollectionPage", "name": "경기·인천 통합생활정보", "url": "https://today-local.com/gyeonggi/"}, {"@type": "CollectionPage", "name": "강원 통합생활정보", "url": "https://today-local.com/gangwon/"}, {"@type": "CollectionPage", "name": "충북 통합생활정보", "url": "https://today-local.com/chungbuk/"}, {"@type": "CollectionPage", "name": "전북 통합생활정보", "url": "https://today-local.com/jeonbuk/"}, {"@type": "CollectionPage", "name": "전남·광주 통합생활정보", "url": "https://today-local.com/jeonnam/"}, {"@type": "CollectionPage", "name": "대구·경북 통합생활정보", "url": "https://today-local.com/gyeongbuk/"}, {"@type": "CollectionPage", "name": "부산·울산·경남 통합생활정보", "url": "https://today-local.com/gyeongnam/"}]}</script>
 <style id="holybar-css">
-/* ── 신정·공휴일 안내 배너 (2026-12-30) — 쿠팡 특가 띠 위, 2줄 컴팩트 ─────
-   · 2027년 평일 공휴일 12개 구간(2일 전 ~ 연휴 끝날, KST)에만 자동 노출
+/* ── 공휴일 안내 배너 (2026-12-30) — 쿠팡 특가 띠 위, 2줄 컴팩트 ───────────
+   · 정적 HTML 은 hidden(display:none), 2027년 평일 공휴일 11개 구간(2일 전 ~ 연휴 끝날, KST)에만 JS 가 채워 노출
    · 클릭하면 별도 페이지 없이 아래 '권역 고르기'(#hubs-tt)로 스크롤 */
 .holybar{display:block;text-decoration:none;color:#123c46;
   background:linear-gradient(112deg,#e6f2ff 0%,#eef6f0 55%,#fdf1de 100%);border-bottom:1px solid #cfdfe9}
@@ -566,11 +566,11 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 </style>
 </head>
 <body>
-<a class="holybar" id="holybar" href="#hubs-tt" aria-label="신정 · 1월 1일(금) 문 여는 약국·병원, 나가기 전에 확인하세요 — 권역 고르기로 이동">
+<a class="holybar" id="holybar" href="#hubs-tt" hidden style="display:none" aria-label="공휴일 연휴 문 여는 약국·병원 안내 — 권역 고르기로 이동">
   <span class="hb-in">
-    <span class="hb-ic" aria-hidden="true">🎆</span>
+    <span class="hb-ic" aria-hidden="true"></span>
     <span class="hb-tx">
-      <b class="hb-t">1월 1일(금) 문 여는 약국·병원, 나가기 전에 확인하세요</b>
+      <b class="hb-t"></b>
       <i class="hb-s">내 지역 고르기 → 병의원·약국 탭에서 일·공휴일 필터 켜기. 출발 전 전화 확인이 제일 확실해요.</i>
     </span>
     <span class="hb-go" aria-hidden="true">지역 고르기 <span aria-hidden="true">→</span></span>
@@ -1035,12 +1035,11 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 })();
 </script>
 <script id="holybar-js">
-/* ── 홈 신정·공휴일 안내 배너 (2026-12-30) ─────────────────────────────────
-   · 2027년 평일 공휴일 12개 구간(2일 전 ~ 연휴 끝날, KST)에만 보인다. 5/3(월)은 노동절 우선.
+/* ── 홈 공휴일 안내 배너 (2026-12-30) ───────────────────────────────────
+   · 2027년 평일 공휴일 11개 구간(2일 전 ~ 연휴 끝날, KST)에만 보인다. 5/3(월)은 노동절 우선.
    · 클릭하면 별도 페이지 없이 홈의 권역 고르기(#hubs-tt)로 스크롤. 미리 보기는 ?holy=1 */
 (function(){
   var K = [
-    [20261230, 20270101, "🎆", "신정", "1월 1일(금) 문 여는 약국·병원, 나가기 전에 확인하세요"],
     [20270204, 20270209, "🧧", "설", "2월 6일(토) 문 여는 약국·병원, 나가기 전에 확인하세요"],
     [20270227, 20270301, "🇰🇷", "3·1절", "3월 1일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
     [20270501, 20270503, "🌷", "노동절", "5월 3일(월) 문 여는 약국·병원, 나가기 전에 확인하세요"],
@@ -1064,6 +1063,8 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   var forced = /[?&]holy=1(&|$)/.test(location.search || '');
   if (!h && !forced){ if (el.parentNode) el.parentNode.removeChild(el); return; }
   if (!h) h = hlNext(now);
+  el.removeAttribute('hidden');
+  el.style.display = '';
   var ic = el.querySelector('.hb-ic'), tt = el.querySelector('.hb-t');
   if (ic) ic.textContent = h[2];
   if (tt) tt.textContent = h[4];
